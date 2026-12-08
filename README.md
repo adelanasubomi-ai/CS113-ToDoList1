@@ -362,3 +362,73 @@ Since Milestone 2, we have added three new features and improved the program's s
 
 ### AI Use – Milestone 3
 AI was used to check for any small errors and find missing requirements
+
+---
+
+## Milestone 4 – Final Project & Presentation
+
+### Description
+
+In Milestone 4, we focused on finalizing our To Do List application, improving input validation, testing the program, and preparing our final project presentation.
+
+We also reviewed feedback from previous milestones and made improvements to make the application easier to use and more reliable.
+
+### Final Improvements
+
+Based on feedback, we improved how the program handles invalid task priorities.
+
+Previously, entering an invalid priority, such as 5, would cancel the task instead of allowing the user to try again.
+
+We updated the program so that:
+
+- Users are asked to enter a priority again if they enter an invalid number.
+- Only priorities 1 (High), 2 (Medium), and 3 (Low) are accepted.
+- Entering letters or other invalid input displays an error message and prompts the user again.
+- The task is successfully added once a valid priority is entered.
+
+### Final Program Features
+
+Our completed To Do List application includes the following features:
+
+1. **Add a Task:** Create a task with a description and priority.
+2. **View Tasks:** Display all saved tasks and their completion status.
+3. **Mark Tasks as Completed:** Update tasks when they are finished.
+4. **Edit a Task:** Change the description of an existing task.
+5. **Delete a Task:** Remove tasks from the list.
+6. **Input Validation:** Handle invalid menu choices, task numbers, empty descriptions, and priorities.
+7. **Exit:** Allow users to safely exit the program.
+
+### Final Testing
+
+We tested the program to make sure its features work correctly and that it handles incorrect input.
+
+| Test | Expected Result |
+|---|---|
+| Add a task with a valid priority | Task successfully added |
+| Enter an invalid priority (5) | Program asks for priority again |
+| Enter letters for priority | Program displays an error and asks again |
+| View existing tasks | All saved tasks are displayed |
+| Mark a task as completed | Completion status is updated |
+| Edit a task | Task description is updated |
+| Delete a task | Selected task is removed |
+| Enter an invalid menu option | Error message is displayed |
+
+### Final Presentation
+
+For our final presentation, we will cover:
+
+- The purpose of our To Do List application and the problem it addresses.
+- The main features and functionality of the program.
+- The Java classes, methods, and programming concepts used.
+- Screenshots of important sections of our Java code with explanations.
+- Examples of the program running and its output.
+- What we learned while developing the application as a group.
+
+### What We Learned
+
+Throughout this project, we gained experience using Java to develop a functional application. We practiced working with arrays, classes, objects, constructors, methods, loops, conditional statements, and input validation.
+
+We also learned how to organize code into separate classes, work together as a group, test program functionality, and improve our project based on feedback.
+
+### AI Use – Milestone 4
+AI was used to help review the Java code, and prepare the final presentation. Group members reviewed and tested the changes to understand the program and its functionality.
